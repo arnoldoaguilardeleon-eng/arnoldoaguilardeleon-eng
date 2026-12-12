@@ -14,7 +14,7 @@
 
 ## 👋 Sobre mí
 
-Estudiante de Ingeniería en Sistemas Computacionales especializándome en **Cloud Network Engineering**: combino redes empresariales Cisco con automatización e infraestructura cloud. También desarrollo aplicaciones web y móviles, y doy clases de Java en un club de programación.
+Estudiante de Ingeniería en Sistemas Computacionales especializándome en **Cloud Network Engineering**: combino redes empresariales Cisco con automatización e infraestructura cloud. También desarrollo aplicaciones web y móviles. Aprendiendo mas sobre la carrera en DevOps.
 
 Construyo un portafolio práctico con laboratorios de **VLAN, OSPF, BGP, Firewall, NAT y DMZ** en entornos empresariales simulados.
 
