@@ -6,6 +6,8 @@
 
 📍 Guadalupe, Nuevo León, México
 
+<img height="200" src="https://images.steamusercontent.com/ugc/919178578052413882/A98B1817101CBF1739BBD165748F034B0D4F624D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" />
+
 </div>
 
 ---
@@ -62,12 +64,16 @@ Construyo un portafolio práctico con laboratorios de **VLAN, OSPF, BGP, Firewal
 
 ## 🧪 Laboratorios de redes
 
+<img align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjMxbG1wYXE3NGg2YmNucGtyaG01dm54eWN5MWg2ZG9odnZrbWh0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WjGyM8rz4m43xPA2tw/giphy.gif" />
+
 | Lab | De qué se trata |
 |---|---|
 | **Enterprise Network Lab** | 4 sucursales, VLAN, OSPF, VPN IPSec |
 | **OSPF Multiarea Lab** | Routing jerárquico, DHCP centralizado |
 | **BGP Lab** | 3 AS interconectados como ISPs reales |
 | **Enterprise Security & Firewall Lab** | ACL, NAT/PAT, DMZ |
+
+<br clear="both">
 
 ---
 
