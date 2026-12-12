@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1BA0D7,100:2496ED&height=180&section=header&text=Arnoldo%20Aguilar&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+
 
 ### Computer Systems Engineering Student · Future Cloud Network Engineer
 
