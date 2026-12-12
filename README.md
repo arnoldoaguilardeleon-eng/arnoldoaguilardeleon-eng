@@ -2,7 +2,7 @@
 
 
 
-### Computer Systems Engineering Student · Future Cloud Network Engineer
+### Computer Systems Engineering Student · Aspiring Cloud & Network Automation Engineer
 
 📍 Guadalupe, Nuevo León, México
 
@@ -14,9 +14,11 @@
 
 ## 👋 Sobre mí
 
-Estudiante de Ingeniería en Sistemas Computacionales especializándome en **Cloud Network Engineering**: combino redes empresariales Cisco con automatización e infraestructura cloud. También desarrollo aplicaciones web y móviles. Aprendiendo mas sobre la carrera en DevOps.
+Estudiante de Ingeniería en Sistemas Computacionales con enfoque en **Cloud Networking, Network Automation y DevOps**. Me interesa construir, automatizar y proteger infraestructuras tecnológicas, combinando conocimientos de redes empresariales con programación y tecnologías cloud.
 
-Construyo un portafolio práctico con laboratorios de **VLAN, OSPF, BGP, Firewall, NAT y DMZ** en entornos empresariales simulados.
+Tengo experiencia práctica en laboratorios de redes con **Cisco** y en entornos de maquinas de **linux**, trabajando con VLAN, OSPF, BGP, NAT, ACL, Firewalls, VPN y DMZ. También desarrollo aplicaciones web y móviles, APIs e integraciones con inteligencia artificial.
+
+Actualmente estoy fortaleciendo mis conocimientos en **Linux, Docker, Go, Rust, CI/CD y Cloud Computing**, mediante proyectos prácticos orientados a infraestructura, automatización, observabilidad y seguridad.
 
 ---
 
