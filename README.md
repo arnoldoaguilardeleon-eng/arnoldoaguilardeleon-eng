@@ -96,6 +96,5 @@ Construyo un portafolio práctico con laboratorios de **VLAN, OSPF, BGP, Firewal
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1BA0D7,100:2496ED&height=100&section=footer" />
 
 </div>
