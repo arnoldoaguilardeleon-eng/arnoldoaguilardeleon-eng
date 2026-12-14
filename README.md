@@ -22,6 +22,15 @@ Actualmente estoy fortaleciendo mis conocimientos en **Linux, Docker, Go, Rust, 
 
 ---
 
+## 🚀 Proyectos destacados
+
+| Proyecto | De qué se trata | Tecnologías |
+|---|---|---|
+| [**NexDesk**](https://github.com/arnoldoaguilardeleon-eng/NexDesk) | Mesa de ayuda con un asistente de IA que consulta y opera tickets mediante MCP, con roles, SLA, tablero Kanban y planes con Stripe (modo de prueba). Demo apagada; se restaura con [esta guía](https://github.com/arnoldoaguilardeleon-eng/NexDesk/blob/main/docs/RESTAURAR.md). | React, TypeScript, Node.js, PostgreSQL, MongoDB |
+| [**CaféTech POS**](https://github.com/arnoldoaguilardeleon-eng/CafeTech-POS) | App de punto de venta para cafetería: pedidos, cobro, inventario, panel de ventas y modo oscuro. | React Native, Expo, Supabase |
+
+---
+
 ## 🛠️ Stack técnico
 
 ### Lenguajes
@@ -33,8 +42,14 @@ Actualmente estoy fortaleciendo mis conocimientos en **Linux, Docker, Go, Rust, 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Frontend: librerías y frameworks
+### Frameworks y plataformas
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ### Bases de datos y backend como servicio
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -96,7 +111,6 @@ Actualmente estoy fortaleciendo mis conocimientos en **Linux, Docker, Go, Rust, 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
 
 
 </div>
