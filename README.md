@@ -2,7 +2,7 @@
 
 
 
-### Computer Systems Engineering Student · Aspiring Cloud & Network Automation Engineer xs
+### Computer Systems Engineering Student · Aspiring Cloud & Network Automation Engineer 
 
 📍 Guadalupe, Nuevo León, México 
 
