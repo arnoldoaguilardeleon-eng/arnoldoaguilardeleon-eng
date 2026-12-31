@@ -12,13 +12,15 @@
 
 ---
 
-## 👋 Sobre mí
+##  Sobre mí
 
-Estudiante de Ingeniería en Sistemas Computacionales con enfoque en **Cloud Networking, Network Automation y DevOps**. Me interesa construir, automatizar y proteger infraestructuras tecnológicas, combinando conocimientos de redes empresariales con programación y tecnologías cloud.
+Soy estudiante de Ingeniería en Sistemas Computacionales en el Tecnológico de Nuevo León, con enfoque en **Cloud Networking, Network Automation y DevOps**.
 
-Tengo experiencia práctica en laboratorios de redes con **Cisco** y en entornos de maquinas de **linux**, trabajando con VLAN, OSPF, BGP, NAT, ACL, Firewalls, VPN y DMZ. También desarrollo aplicaciones web y móviles, APIs e integraciones con inteligencia artificial.
+Mi principal fortaleza son las redes empresariales. He trabajado en laboratorios con equipos Cisco y entornos virtualizados con Linux, configurando VLAN, OSPF, BGP, NAT, ACL, firewalls, VPN IPsec y DMZ.
 
-Actualmente estoy fortaleciendo mis conocimientos en **Linux, Docker, Go, Rust, CI/CD y Cloud Computing**, mediante proyectos prácticos orientados a infraestructura, automatización, observabilidad y seguridad.
+También desarrollo aplicaciones web y móviles, APIs REST e integraciones con inteligencia artificial. Me interesa combinar el desarrollo de software con la automatización de redes y la administración de infraestructura.
+
+Actualmente estoy ampliando mis conocimientos en **Linux, Docker, CI/CD y Cloud Computing**. Mi objetivo profesional es especializarme en ingeniería de redes cloud y automatización de infraestructura.
 
 ---
 
