@@ -10,7 +10,7 @@ Guadalupe, Nuevo León, México
 
 <img height="200" src="https://images.steamusercontent.com/ugc/919178578052413882/A98B1817101CBF1739BBD165748F034B0D4F624D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/arnoldoaguilardeleon-eng)
+
 
 </div>
 
