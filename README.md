@@ -8,6 +8,8 @@
 
 Guadalupe, Nuevo León, México
 
+<img height="200" src="https://images.steamusercontent.com/ugc/919178578052413882/A98B1817101CBF1739BBD165748F034B0D4F624D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" />
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/arnoldoaguilardeleon-eng)
 
 </div>
@@ -82,6 +84,8 @@ including order management, inventory control, and sales analytics.
 
 ## Network & Infrastructure Labs
 
+<img align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjMxbG1wYXE3NGg2YmNucGtyaG01dm54eWN5MWg2ZG9odnZrbWh0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WjGyM8rz4m43xPA2tw/giphy.gif" />
+
 | Laboratory | Technologies |
 |---|---|
 | Enterprise Network Lab | VLAN, Inter-VLAN Routing, OSPF, IPsec |
@@ -89,6 +93,8 @@ including order management, inventory control, and sales analytics.
 | BGP Lab | Autonomous Systems, eBGP |
 | Network Security Lab | ACL, NAT, PAT, DMZ, Firewalls |
 | Linux Homelab | Rocky Linux, VMware, Server Administration |
+
+<br clear="both">
 
 ---
 
