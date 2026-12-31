@@ -47,11 +47,11 @@ Infrastructure as Code, containerization, and CI/CD.
 
 ### [DealCraft](https://github.com/arnoldoaguilardeleon-eng/DealCraft)
 
-**CRM & ERP Quotation Platform**
+**Presales and Quotation Platform** · *In development*
 
-A modular quotation platform for small and medium-sized businesses,
-featuring server-side pricing, business rules, configurable solutions,
-and quotation management.
+A presales platform for micro, small, and medium-sized businesses,
+featuring solution configuration, server-side business rules and
+pricing, and quotation and proposal management.
 
 `TypeScript` `React` `Node.js` `PostgreSQL` `GitHub Actions`
 
@@ -111,27 +111,37 @@ including order management, inventory control, and sales analytics.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### Programming Languages
+### Frontend
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+### Backend
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-
-### Backend & Frontend
-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 ### Databases
 
+**SQL**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**NoSQL**
+
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Backend as a Service**
+
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
 ### AI Engineering
@@ -163,7 +173,7 @@ including order management, inventory control, and sales analytics.
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arnoldoaguilardeleon-eng&show_icons=true&theme=github_dark&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=arnoldoaguilardeleon-eng&theme=github-dark-blue&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=arnoldoaguilardeleon-eng&theme=github-dark-blue&hide_border=true)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
