@@ -12,15 +12,13 @@
 
 ---
 
-##  Sobre mí
+## 👋 Sobre mí
 
-Soy estudiante de Ingeniería en Sistemas Computacionales en el Tecnológico de Nuevo León, con enfoque en **Cloud Networking, Network Automation y DevOps**.
+Estudiante de Ingeniería en Sistemas Computacionales con enfoque en **Cloud Networking, Network Automation y DevOps**. Me interesa construir, automatizar y proteger infraestructuras tecnológicas, combinando conocimientos de redes empresariales con programación y tecnologías cloud.
 
-Mi principal fortaleza son las redes empresariales. He trabajado en laboratorios con equipos Cisco y entornos virtualizados con Linux, configurando VLAN, OSPF, BGP, NAT, ACL, firewalls, VPN IPsec y DMZ.
+Tengo experiencia práctica en laboratorios de redes con **Cisco** y en entornos de maquinas de **linux**, trabajando con VLAN, OSPF, BGP, NAT, ACL, Firewalls, VPN y DMZ. También desarrollo aplicaciones web y móviles, APIs e integraciones con inteligencia artificial.
 
-También desarrollo aplicaciones web y móviles, APIs REST e integraciones con inteligencia artificial. Me interesa combinar el desarrollo de software con la automatización de redes y la administración de infraestructura.
-
-Actualmente estoy ampliando mis conocimientos en **Linux, Docker, CI/CD y Cloud Computing**. Mi objetivo profesional es especializarme en ingeniería de redes cloud y automatización de infraestructura.
+Actualmente estoy fortaleciendo mis conocimientos en **Linux, Docker, Go, Rust, CI/CD y Cloud Computing**, mediante proyectos prácticos orientados a infraestructura, automatización, observabilidad y seguridad.
 
 ---
 
@@ -38,8 +36,6 @@ Actualmente estoy ampliando mis conocimientos en **Linux, Docker, CI/CD y Cloud 
 ### Lenguajes
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
@@ -69,19 +65,16 @@ Actualmente estoy ampliando mis conocimientos en **Linux, Docker, CI/CD y Cloud 
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
-### 📚 En aprendizaje
+### 📚 Nivel básico, en mejora
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-
-### 🚧 Cloud, DevOps y automatización
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+### 🚧 En construcción (Cloud y DevOps)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ---
