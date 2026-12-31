@@ -1,121 +1,252 @@
 <div align="center">
 
+# 「 SYSTEM INITIALIZED 」
 
+<img src="https://images.steamusercontent.com/ugc/919178578052413882/A98B1817101CBF1739BBD165748F034B0D4F624D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" height="200"/>
 
-### Computer Systems Engineering Student · Aspiring Cloud & Network Automation Engineer 
+# ARNOLDO AGUILAR
 
-📍 Guadalupe, Nuevo León, México 
+### 「 Incarnator of the Cloud 」
 
-<img height="200" src="https://images.steamusercontent.com/ugc/919178578052413882/A98B1817101CBF1739BBD165748F034B0D4F624D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" />
+**Computer Systems Engineering Student**
+
+*Aspiring Cloud & Network Automation Engineer*
+
+📍 Guadalupe, Nuevo León, México
+
+![Status](https://img.shields.io/badge/SYSTEM-ONLINE-00FF88?style=for-the-badge)
+![Class](https://img.shields.io/badge/CLASS-Cloud_Network_Engineer-5865F2?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-Training-D4AF37?style=for-the-badge)
 
 </div>
 
 ---
 
-## 👋 Sobre mí
+## 「 SYSTEM NOTIFICATION 」
 
-Estudiante de Ingeniería en Sistemas Computacionales con enfoque en **Cloud Networking, Network Automation y DevOps**. Me interesa construir, automatizar y proteger infraestructuras tecnológicas, combinando conocimientos de redes empresariales con programación y tecnologías cloud.
-
-Tengo experiencia práctica en laboratorios de redes con **Cisco** y en entornos de maquinas de **linux**, trabajando con VLAN, OSPF, BGP, NAT, ACL, Firewalls, VPN y DMZ. También desarrollo aplicaciones web y móviles, APIs e integraciones con inteligencia artificial.
-
-Actualmente estoy fortaleciendo mis conocimientos en **Linux, Docker, Go, Rust, CI/CD y Cloud Computing**, mediante proyectos prácticos orientados a infraestructura, automatización, observabilidad y seguridad.
+> [!NOTE]
+> **The constellation has begun observing this incarnation.**
+>
+> A new scenario has been assigned.
+>
+> **Main Scenario:** Become a Cloud Network Engineer.
 
 ---
 
-## 🚀 Proyectos destacados
+## 「 Incarnation Profile 」
 
-| Proyecto | De qué se trata | Tecnologías |
+```yaml
+Incarnation:
+  Name: Arnoldo Aguilar
+  Class: Cloud Network Engineer
+  Secondary Class: DevOps Engineer
+  Origin: Mexico
+  Status: Active
+  Alignment: Infrastructure & Automation
+
+  Primary Attributes:
+    - Enterprise Networking
+    - Cloud Computing
+    - Network Automation
+    - Infrastructure Security
+
+  Secondary Attributes:
+    - Backend Development
+    - Artificial Intelligence
+    - DevSecOps
+```
+
+---
+
+## 「 Attribute Window 」
+
+| Attribute | Specialization | Status |
 |---|---|---|
-| [**NexDesk**](https://github.com/arnoldoaguilardeleon-eng/NexDesk) | Mesa de ayuda con un asistente de IA que consulta y opera tickets mediante MCP, con roles, SLA, tablero Kanban y planes con Stripe (modo de prueba). Demo apagada; se restaura con [esta guía](https://github.com/arnoldoaguilardeleon-eng/NexDesk/blob/main/docs/RESTAURAR.md). | React, TypeScript, Node.js, PostgreSQL, MongoDB |
-| [**CaféTech POS**](https://github.com/arnoldoaguilardeleon-eng/CafeTech-POS) | App de punto de venta para cafetería: pedidos, cobro, inventario, panel de ventas y modo oscuro. | React Native, Expo, Supabase |
+| 🌐 Networking | Cisco Enterprise | Main Attribute |
+| ☁️ Cloud | Cloud Infrastructure | Training |
+| ⚙️ DevOps | CI/CD & Automation | Training |
+| 🛡️ Security | Network Security | Developing |
+| 💻 Backend | APIs & Services | Active |
+| 🤖 Artificial Intelligence | Agents & MCP | Active |
+| 🐧 Linux | Server Administration | Active |
 
 ---
 
-## 🛠️ Stack técnico
+## 「 Main Scenarios 」
 
-### Lenguajes
+### Scenario 01 — Cloud Network Engineer
 
-#### 🎨 Frontend
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+- [ ] Cloud Infrastructure
+- [ ] AWS Networking
+- [ ] Azure Networking
+- [ ] Infrastructure as Code
+- [ ] Hybrid Cloud Architecture
 
-#### ⚙️ Backend
+### Scenario 02 — DevOps Engineer
+
+- [x] Git & GitHub
+- [x] Linux Fundamentals
+- [ ] Docker
+- [ ] CI/CD Pipelines
+- [ ] Kubernetes
+- [ ] Terraform
+- [ ] Ansible
+- [ ] Observability
+
+### Scenario 03 — Network Specialist
+
+- [x] VLAN
+- [x] OSPF
+- [x] BGP
+- [x] NAT / PAT
+- [x] ACL
+- [x] DMZ
+- [x] IPsec VPN
+- [x] Firewall Configuration
+
+---
+
+## 「 Stories of the Incarnation 」
+
+> Every completed project becomes a story.
+
+### 📖 NexDesk
+
+[![Repository](https://img.shields.io/badge/Repository-NexDesk-181717?style=for-the-badge&logo=github)](https://github.com/arnoldoaguilardeleon-eng/NexDesk)
+![Completed](https://img.shields.io/badge/Status-Completed-00AA66?style=for-the-badge)
+
+AI-powered IT help desk with ticket management, MCP integration,
+role-based access, SLA monitoring and Kanban boards.
+
+`React` `TypeScript` `Node.js` `PostgreSQL` `MongoDB` `MCP`
+
+---
+
+### 📖 DealCraft
+
+[![Repository](https://img.shields.io/badge/Repository-DealCraft-181717?style=for-the-badge&logo=github)](https://github.com/arnoldoaguilardeleon-eng/DealCraft)
+![Progress](https://img.shields.io/badge/Status-In_Development-D4AF37?style=for-the-badge)
+
+CRM and ERP quotation platform with business rules,
+modular configurations and future AI advisory capabilities.
+
+`React` `TypeScript` `Node.js` `PostgreSQL` `GitHub Actions`
+
+---
+
+### 📖 CaféTech POS
+
+[![Repository](https://img.shields.io/badge/Repository-CaféTech_POS-181717?style=for-the-badge&logo=github)](https://github.com/arnoldoaguilardeleon-eng/CafeTech-POS)
+
+Mobile point-of-sale system for coffee shops,
+including orders, inventory and sales management.
+
+`React Native` `Expo` `Supabase`
+
+---
+
+## 「 Skill Acquisition 」
+
+### 🌐 Network Skills
+
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-Enterprise-34495E?style=for-the-badge)
+
+`VLAN` `OSPF` `BGP` `NAT` `ACL` `VPN` `DMZ` `Firewalls`
+
+### ⚙️ Backend Skills
+
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-### Frameworks y plataformas
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### 🎨 Frontend Skills
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Bases de datos y backend como servicio
+### 🗄️ Database Skills
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Sistemas y contenedores
+### 🐧 Infrastructure Skills
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### Redes
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+### 🔮 Hidden Skills — Artificial Intelligence
 
-### 📚 Nivel básico, en mejora
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![AI](https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-222222?style=for-the-badge)
+![Function Calling](https://img.shields.io/badge/Function_Calling-6A5ACD?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-### 🚧 En construcción (Cloud y DevOps)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+---
+
+## 「 Skills in Training 」
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
-## 🧪 Laboratorios de redes
+## 「 Training Grounds 」
 
-<img align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjMxbG1wYXE3NGg2YmNucGtyaG01dm54eWN5MWg2ZG9odnZrbWh0aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WjGyM8rz4m43xPA2tw/giphy.gif" />
-
-| Lab | De qué se trata |
+| Scenario | Description |
 |---|---|
-| **Enterprise Network Lab** | 4 sucursales, VLAN, OSPF, VPN IPSec |
-| **OSPF Multiarea Lab** | Routing jerárquico, DHCP centralizado |
-| **BGP Lab** | 3 AS interconectados como ISPs reales |
-| **Enterprise Security & Firewall Lab** | ACL, NAT/PAT, DMZ |
-
-<br clear="both">
+| 🌐 Enterprise Network Lab | 4 branches, VLAN, OSPF, IPsec VPN |
+| ⚔️ OSPF Multiarea Lab | Hierarchical routing and centralized DHCP |
+| 🌍 BGP Lab | Three interconnected autonomous systems |
+| 🛡️ Enterprise Security Lab | ACL, NAT/PAT, firewalls and DMZ |
+| 🐧 Linux Homelab | Rocky Linux, VMware and server administration |
 
 ---
 
-## 📊 GitHub Stats
+## 「 Constellation Records 」
 
 <div align="center">
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=arnoldoaguilardeleon-eng&theme=dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arnoldoaguilardeleon-eng&show_icons=true&theme=github_dark&hide_border=true)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arnoldoaguilardeleon-eng/arnoldoaguilardeleon-eng/pacman-output/pacman-contribution-graph-dark.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/arnoldoaguilardeleon-eng/arnoldoaguilardeleon-eng/pacman-output/pacman-contribution-graph.svg">
-</picture>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=arnoldoaguilardeleon-eng&theme=dark&hide_border=true)
 
 </div>
 
 ---
 
+## 「 The Story Continues 」
+
 <div align="center">
 
+**[ SYSTEM MESSAGE ]**
 
+*The scenario is not yet complete.*
+
+*The incarnation continues to grow.*
+
+**「 The story has only just begun. 」**
+
+![System](https://img.shields.io/badge/SCENARIO-IN_PROGRESS-D4AF37?style=for-the-badge)
 
 </div>
